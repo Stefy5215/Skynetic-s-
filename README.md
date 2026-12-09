@@ -9,7 +9,7 @@ Aerofix es un proyecto desarrollado por Skynetic's, un equipo guatemalteco que p
    CONOCE MAS SOBRE SKYNETIC'S 
 
 
-# TEAM MEMBERS 🩷
+## TEAM MEMBERS 🩷
 •Melanny Jimena Lisseth Muralles Estrada (Programadora principal)
 
 •Kyrsten Arlette Nicole Márquez Escobar (diseñadora principal)
