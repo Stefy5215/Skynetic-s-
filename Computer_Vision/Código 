@@ -1,0 +1,99 @@
+import smbus2
+import time
+import struct
+from dataclasses import dataclass
+
+
+@dataclass
+class Block:
+    x: int
+    y: int
+    width: int
+    height: int
+    ID: int
+
+
+@dataclass
+class Arrow:
+    x_start: int
+    y_start: int
+    x_end: int
+    y_end: int
+    ID: int
+
+
+class HuskyLensLibrary:
+
+    def __init__(self, proto="I2C"):
+        if proto.upper() != "I2C":
+            raise ValueError("Protocolo no compatible")
+
+        self.address = 0x32
+        self.bus = smbus2.SMBus(1)
+
+    def send_command(self, command):
+        packet = [0x55, 0xAA, 0x11, 0x00, command]
+        checksum = sum(packet) & 0xFF
+        packet.append(checksum)
+
+        msg = smbus2.i2c_msg.write(self.address, packet)
+        self.bus.i2c_rdwr(msg)
+
+        time.sleep(0.05)
+
+    def read_packet(self):
+        header = bytes(
+            self.bus.read_byte(self.address)
+            for _ in range(5)
+        )
+
+        if header[:3] != b"\x55\xAA\x11":
+            raise ValueError("Encabezado incorrecto")
+
+        length = header[3]
+        command = header[4]
+
+        data = bytes(
+            self.bus.read_byte(self.address)
+            for _ in range(length)
+        )
+
+        checksum = self.bus.read_byte(self.address)
+
+        if (sum(header + data) & 0xFF) != checksum:
+            raise ValueError("Checksum incorrecto")
+
+        return command, data
+
+    def requestAll(self):
+        self.send_command(0x20)
+
+        command, data = self.read_packet()
+
+        if command != 0x29 or len(data) < 2:
+            raise ValueError("Respuesta inesperada")
+
+        count = int.from_bytes(data[:2], "little")
+        results = []
+
+        for _ in range(count):
+            command, data = self.read_packet()
+
+            if len(data) != 10:
+                raise ValueError("Datos incompletos")
+
+            values = struct.unpack("<5H", data)
+
+            if command == 0x2A:
+                results.append(Block(*values))
+
+            elif command == 0x2B:
+                results.append(Arrow(*values))
+
+            else:
+                raise ValueError("Comando desconocido")
+
+        return results
+
+    def close(self):
+        self.bus.close()
