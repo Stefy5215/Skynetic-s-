@@ -16,7 +16,14 @@ Aerofix is a project developed by Skynetic's, a Guatemalan team participating in
 
 - Stefany Andrea Tobar de Paz (Electronics Specialist)
 
-We are Skynetic's, a team of three 16-year-old Guatemalan girls passionate about technology, robotics, and innovation. We combine our skills in programming, electronics, and design to create solutions that generate a positive impact, driven by our desire to learn, overcome new challenges, and showcase Guatemala's young talent at WRO 2026. 🇬🇹
+We are Skynetic's, a team of three 16-year-old Guatemalan girls passionate about technology, robotics, and innovation. We combine our skills in programming, electronics, and design to create solutions that generate a positive impact, driven by our desire to learn, overcome new challenges, and showcase Guatemala's young talent at WRO 2026. 
+
+## Discover Our Project
+
+- [Fieldwork and Validation](FIELDWORK.md)
+- [Computer Vision](Computer_Vision/)
+- [Communication](Communication/)
+
 
 ## Table of Contents
 
