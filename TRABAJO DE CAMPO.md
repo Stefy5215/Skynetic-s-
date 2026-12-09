@@ -31,7 +31,7 @@ Escuchar a quienes trabajan diariamente para proteger nuestra historia nos permi
 
 <table>
   <tr>
-    <td><img src="foto1.jpg" width="250"></td>
+    <td><img src="Tikal 1" width="250"></td>
     <td><img src="foto2.jpg" width="250"></td>
     <td><img src="foto3.jpg" width="250"></td>
   </tr>
