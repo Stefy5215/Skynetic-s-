@@ -40,9 +40,18 @@ En Yaxhá realizamos pruebas de campo con Aerofix, evaluando su funcionamiento y
 
 Después de meses de desarrollo, ver nuestra tecnología en un escenario real nos recordó por qué comenzamos este proyecto.
 
+| Fotografía 1 | Fotografía 2 | Fotografía 3 |
+| --- | --- | --- |
+| ![](imagenes/Yaxha%201.jpg) | ![](imagenes/Yaxha%202.jpg) | ![](imagenes/Yaxha%203.jpg) |
+| ![](imagenes/Yaxha%204.jpg) | ![](imagenes/Yaxha%205.jpg) | ![](imagenes/Yaxha%206.jpg) |
+
 ### Iximché – Chimaltenango | Ampliando nuestra investigación
 
 Visitamos Iximché con el propósito de ampliar nuestra investigación, observar diferentes estructuras arqueológicas y comprender cómo sus características y condiciones de conservación podrían influir en la implementación de Aerofix.
 
 Esta experiencia nos permitió reconocer que cada sitio presenta desafíos particulares, pero todos comparten una misma necesidad: preservar su historia para las futuras generaciones.
 
+| Fotografía 1 | Fotografía 2 | Fotografía 3 |
+| --- | --- | --- |
+| ![](imagenes/Iximche%201.jpg) | ![](imagenes/Iximche%202.jpg) | ![](imagenes/Iximche%203.jpg) |
+| ![](imagenes/Iximche%204.jpg) | ![](imagenes/Iximche%205.jpg) | ![](imagenes/Iximche%206.jpg) |
