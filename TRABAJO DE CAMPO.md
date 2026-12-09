@@ -29,6 +29,18 @@ Visitamos Tikal con el objetivo de conocer de primera mano los desafíos que enf
 
 Escuchar a quienes trabajan diariamente para proteger nuestra historia nos permitió comprender la verdadera importancia de nuestro proyecto.
 
+<table>
+  <tr>
+    <td><img src="foto1.jpg" width="250"></td>
+    <td><img src="foto2.jpg" width="250"></td>
+    <td><img src="foto3.jpg" width="250"></td>
+  </tr>
+  <tr>
+    <td><img src="foto4.jpg" width="250"></td>
+    <td><img src="foto5.jpg" width="250"></td>
+    <td><img src="foto6.jpg" width="250"></td>
+  </tr>
+</table>
 ### Yaxhá – Petén | De la teoría a la realidad
 
 En Yaxhá realizamos pruebas de campo con Aerofix, evaluando su funcionamiento y su capacidad de detección de grietas en un entorno arqueológico real. Además, conversamos con especialistas para conocer sus perspectivas sobre la implementación de nuevas tecnologías en la conservación.
