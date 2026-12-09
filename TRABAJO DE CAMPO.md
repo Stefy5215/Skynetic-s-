@@ -3,6 +3,7 @@
 Con Aerofix, decidimos ir más allá del prototipo y adentrarnos en el corazón del patrimonio arqueológico de Guatemala, donde cada grieta cuenta una historia y cada descubrimiento representa una oportunidad para preservar nuestro pasado.
 
 •[Objetivos](#Objetivos)
+
 •[Visitas](#Visitas)
 ## Objetivos 
 
