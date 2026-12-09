@@ -1,0 +1,38 @@
+from math import hypot
+
+
+def clasificar_grieta(objeto):
+
+    if hasattr(objeto, "width"):
+        medida = max(objeto.width, objeto.height)
+
+    elif hasattr(objeto, "x_start"):
+        medida = hypot(
+            objeto.x_end - objeto.x_start,
+            objeto.y_end - objeto.y_start
+        )
+
+    else:
+        raise ValueError("Objeto no compatible")
+
+    if medida <= 75:
+        clasificacion = "Leve"
+        color = "Verde"
+        prioridad = "Baja"
+
+    elif medida <= 150:
+        clasificacion = "Urgente"
+        color = "Naranja"
+        prioridad = "Alta"
+
+    else:
+        clasificacion = "Crítica"
+        color = "Rojo"
+        prioridad = "Inmediata"
+
+    return {
+        "medida_px": round(medida, 2),
+        "clasificacion": clasificacion,
+        "color": color,
+        "prioridad": prioridad
+    }
