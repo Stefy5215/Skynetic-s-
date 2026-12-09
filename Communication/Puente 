@@ -1,0 +1,85 @@
+from huskylib import HuskyLensLibrary
+from clasificar_grieta import clasificar_grieta
+from capturar_foto import capturar_foto
+from crear_pdf import crear_pdf
+from generar_informe import generar_y_subir_informe
+
+
+def main():
+
+    print("====================================")
+    print("         AEROFIX - SKYNETICS")
+    print("   Intelligent Inspection System")
+    print("====================================")
+
+    husky = HuskyLensLibrary("I2C")
+
+    try:
+
+        input("Presiona Enter para realizar una inspección en tierra...")
+
+        objetos = husky.requestAll()
+
+        detecciones = [
+            objeto for objeto in objetos
+            if objeto.ID != 0
+        ]
+
+        if not detecciones:
+            print("No se detectaron posibles grietas")
+            return
+
+        for objeto in detecciones:
+
+            try:
+
+                # Clasificar la grieta
+                resultado = clasificar_grieta(objeto)
+
+                print("\nPosible grieta detectada")
+                print(f"ID: {objeto.ID}")
+                print(f"Tamaño: {resultado['medida_px']} px")
+                print(f"Clasificación: {resultado['clasificacion']}")
+                print(f"Prioridad: {resultado['prioridad']}")
+
+                # Capturar fotografía
+                ruta_foto = capturar_foto()
+
+                # Preparar informe PDF
+                doc, story, ruta_pdf = crear_pdf(
+                    objeto,
+                    ruta_foto,
+                    resultado
+                )
+
+                # Generar informe y subir información
+                registro = generar_y_subir_informe(
+                    doc,
+                    story,
+                    ruta_pdf,
+                    ruta_foto,
+                    resultado
+                )
+
+                if registro:
+                    print("Inspección registrada correctamente")
+                    print(f"ID: {registro['id_inspeccion']}")
+
+                else:
+                    print("Inspección guardada localmente")
+
+            except Exception as error:
+                print(f"Error durante el registro: {error}")
+
+    except KeyboardInterrupt:
+        print("\nSistema detenido")
+
+    except (OSError, ValueError) as error:
+        print(f"Error de comunicación: {error}")
+
+    finally:
+        husky.close()
+
+
+if __name__ == "__main__":
+    main()
