@@ -5,7 +5,12 @@ Con Aerofix, decidimos ir más allá del prototipo y adentrarnos en el corazón 
 •[Objetivos](#Objetivos)
 
 •[Visitas](#Visitas)
+
+•[La voz de quienes protegen nuestra historia](#La-voz-de-quienes-protegen-nuestra-historia)
+
+
 ## Objetivos 
+
 
 • Comprender la problemática del deterioro del patrimonio arqueológico directamente desde su origen.
 
@@ -55,3 +60,12 @@ Esta experiencia nos permitió reconocer que cada sitio presenta desafíos parti
 | --- | --- | --- |
 | ![](imagenes/Iximche%201.jpg) | ![](imagenes/Iximche%202.jpg) | ![](imagenes/Iximche%203.jpg) |
 | ![](imagenes/Iximche%204.jpg) | ![](imagenes/Iximche%205.jpg) | ![](imagenes/Iximche%206.jpg) |
+
+## La voz de quienes protegen nuestra historia
+
+Durante nuestras visitas de campo, tuvimos la oportunidad de entrevistar a arqueólogos y especialistas que dedican su vida a la conservación del patrimonio cultural. Sus testimonios nos permitieron comprender las limitaciones de las inspecciones tradicionales y reconocer el potencial de Aerofix como herramienta para facilitar su labor.
+
+Estas conversaciones nos confirmaron que nuestro proyecto no nace únicamente de una idea innovadora, sino de una necesidad real. Como tres jóvenes guatemaltecas, entendimos que nuestra capacidad de crear tecnología también implica una responsabilidad con nuestra historia.
+
+Aerofix no nació para ganar una competencia, sino para proteger un legado que, una vez perdido, ninguna tecnología podría recuperar. Quizás hoy nuestro equipo no pueda estar físicamente frente a ustedes, pero nuestro trabajo, nuestro propósito y nuestra ilusión están más presentes que nunca.
+
