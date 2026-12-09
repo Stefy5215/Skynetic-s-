@@ -1,0 +1,54 @@
+import time
+
+from huskylib import HuskyLensLibrary
+from clasificar_grieta import clasificar_grieta
+
+
+husky = HuskyLensLibrary("I2C")
+
+print("================================")
+print("       AEROFIX - SKYNETICS")
+print("    Sistema de clasificación")
+print("================================")
+
+try:
+    while True:
+
+        try:
+            objetos = husky.requestAll()
+            detectado = False
+
+            for objeto in objetos:
+
+                if objeto.ID == 0:
+                    continue
+
+                detectado = True
+                resultado = clasificar_grieta(objeto)
+
+                print("\nPosible grieta detectada")
+                print(f"ID: {objeto.ID}")
+                print(f"Tamaño: {resultado['medida_px']} px")
+                print(f"Clasificación: {resultado['clasificacion']}")
+                print(f"Color: {resultado['color']}")
+                print(f"Prioridad: {resultado['prioridad']}")
+
+                if hasattr(objeto, "x"):
+                    print(f"X: {objeto.x}")
+                    print(f"Y: {objeto.y}")
+
+                print("--------------------------------")
+
+            if not detectado:
+                print("Buscando grietas...")
+
+        except (OSError, ValueError) as error:
+            print(f"Error de comunicación: {error}")
+
+        time.sleep(0.5)
+
+except KeyboardInterrupt:
+    print("\nSistema detenido")
+
+finally:
+    husky.close()
