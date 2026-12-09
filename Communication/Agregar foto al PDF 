@@ -1,0 +1,104 @@
+import os
+import json
+
+from pathlib import Path
+from uuid import uuid4
+from datetime import datetime, timezone
+from supabase import create_client
+
+
+def generar_y_subir_informe(
+    doc,
+    story,
+    ruta_pdf,
+    ruta_foto,
+    resultado
+):
+
+    ruta_pdf = Path(ruta_pdf)
+    ruta_foto = Path(ruta_foto)
+
+    if not ruta_foto.is_file():
+        raise FileNotFoundError("No se encontró la fotografía")
+
+    ruta_pdf.parent.mkdir(parents=True, exist_ok=True)
+
+    # Generar PDF local
+    doc.build(story)
+
+    print(f"PDF generado: {ruta_pdf}")
+
+    id_inspeccion = uuid4().hex
+
+    nombre_foto = f"{id_inspeccion}/{ruta_foto.name}"
+    nombre_pdf = f"{id_inspeccion}/informes/{ruta_pdf.name}"
+    nombre_json = f"{id_inspeccion}/datos.json"
+
+    datos = {
+        "id_inspeccion": id_inspeccion,
+        "fecha": datetime.now(timezone.utc).isoformat(),
+        "clasificacion": resultado["clasificacion"],
+        "medida_px": resultado["medida_px"],
+        "prioridad": resultado["prioridad"],
+        "color": resultado["color"],
+        "ruta_foto": nombre_foto,
+        "ruta_pdf": nombre_pdf
+    }
+
+    # Guardar los datos localmente
+    ruta_json = ruta_pdf.with_suffix(".json")
+
+    ruta_json.write_text(
+        json.dumps(datos, ensure_ascii=False, indent=4),
+        encoding="utf-8"
+    )
+
+    try:
+
+        supabase = create_client(
+            os.environ["SUPABASE_URL"],
+            os.environ["SUPABASE_KEY"]
+        )
+
+        bucket = supabase.storage.from_("fotos_grietas")
+
+        # Subir fotografía
+        with open(ruta_foto, "rb") as archivo:
+            bucket.upload(
+                path=nombre_foto,
+                file=archivo,
+                file_options={
+                    "content-type": "image/jpeg"
+                }
+            )
+
+        # Subir informe PDF
+        with open(ruta_pdf, "rb") as archivo:
+            bucket.upload(
+                path=nombre_pdf,
+                file=archivo,
+                file_options={
+                    "content-type": "application/pdf"
+                }
+            )
+
+        # Subir datos de clasificación
+        with open(ruta_json, "rb") as archivo:
+            bucket.upload(
+                path=nombre_json,
+                file=archivo,
+                file_options={
+                    "content-type": "application/json"
+                }
+            )
+
+        print("Información enviada a Supabase correctamente")
+
+        return datos
+
+    except Exception as error:
+
+        print(f"Error de conexión con Supabase: {error}")
+        print("La información permanece guardada localmente")
+
+        return None
