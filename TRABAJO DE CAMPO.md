@@ -10,6 +10,7 @@ Con Aerofix, decidimos ir más allá del prototipo y adentrarnos en el corazón 
 
 •[Mejora implementada](#Mejora-implementada)
 
+•[Conclusiones](#Conclusiones)
 
 ## Objetivos 
 
@@ -79,4 +80,16 @@ Durante las entrevistas, los arqueólogos nos recomendaron incorporar la medici�
 Esta mejora refleja nuestro compromiso de escuchar a los especialistas y transformar sus necesidades en soluciones tecnológicas.
 
 Aerofix no solo evolucionó gracias a nuestros conocimientos, sino también gracias a las voces de quienes dedican su vida a proteger nuestra historia.
+
+## Conclusiones
+
+El trabajo de campo nos permitió confirmar que Aerofix responde a una necesidad real en la conservación del patrimonio arqueológico. Las visitas a Tikal, Yaxhá e Iximché, junto con las entrevistas a arqueólogos, fueron fundamentales para comprender la problemática, evaluar nuestra tecnología e implementar mejoras basadas en las necesidades de los especialistas.
+
+Como equipo, demostramos que la robótica y la inteligencia artificial pueden convertirse en aliadas de la arqueología, facilitando la detección y evaluación de grietas y contribuyendo a la preservación de estructuras históricas.
+
+Este proyecto nos enseñó que la innovación no depende de la edad, sino de la capacidad de observar, escuchar y transformar una problemática en una solución.
+
+Como tres jóvenes guatemaltecas, soñamos con un futuro en el que la tecnología no solo nos permita descubrir nuevos mundos, sino también proteger aquel que nuestros antepasados nos dejaron.
+
+Aerofix — Preserving the past, inspiring the future.
 
