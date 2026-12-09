@@ -1,0 +1,134 @@
+from pathlib import Path
+from datetime import datetime
+from uuid import uuid4
+
+from reportlab.platypus import (
+    SimpleDocTemplate,
+    Paragraph,
+    Spacer,
+    Image,
+    Table,
+    TableStyle
+)
+
+from reportlab.lib import colors
+from reportlab.lib.styles import getSampleStyleSheet
+from reportlab.lib.pagesizes import letter
+from reportlab.lib.utils import ImageReader
+
+
+def crear_pdf(objeto, ruta_foto, resultado, carpeta="informes"):
+
+    carpeta = Path(carpeta)
+    carpeta.mkdir(parents=True, exist_ok=True)
+
+    ruta_pdf = carpeta / f"informe_{uuid4().hex}.pdf"
+
+    doc = SimpleDocTemplate(
+        str(ruta_pdf),
+        pagesize=letter
+    )
+
+    estilos = getSampleStyleSheet()
+    story = []
+
+    fecha = datetime.now().strftime("%d/%m/%Y %H:%M:%S")
+
+    colores = {
+        "Leve": colors.HexColor("#22C55E"),
+        "Urgente": colors.HexColor("#F97316"),
+        "Crítica": colors.HexColor("#DC2626")
+    }
+
+    color = colores[resultado["clasificacion"]]
+
+    story.append(
+        Paragraph("AEROFIX - SKYNETICS", estilos["Title"])
+    )
+
+    story.append(
+        Paragraph(
+            "Informe técnico de inspección",
+            estilos["Heading2"]
+        )
+    )
+
+    story.append(Spacer(1, 20))
+
+    datos = [
+        ["Fecha", fecha],
+        ["ID de detección", str(objeto.ID)],
+        ["Tamaño", f"{resultado['medida_px']} px"],
+        ["Clasificación", resultado["clasificacion"]],
+        ["Prioridad", resultado["prioridad"]]
+    ]
+
+    tabla = Table(datos, colWidths=[150, 280])
+
+    tabla.setStyle(TableStyle([
+        ("BACKGROUND", (0, 0), (0, -1), colors.lightgrey),
+        ("BACKGROUND", (1, 3), (1, 3), color),
+        ("TEXTCOLOR", (1, 3), (1, 3), colors.white),
+        ("FONTNAME", (0, 0), (0, -1), "Helvetica-Bold"),
+        ("GRID", (0, 0), (-1, -1), 0.5, colors.grey),
+        ("BOTTOMPADDING", (0, 0), (-1, -1), 10),
+        ("TOPPADDING", (0, 0), (-1, -1), 10)
+    ]))
+
+    story.append(tabla)
+    story.append(Spacer(1, 25))
+
+    story.append(
+        Paragraph("Evidencia fotográfica", estilos["Heading2"])
+    )
+
+    ancho, alto = ImageReader(ruta_foto).getSize()
+    escala = min(400 / ancho, 280 / alto)
+
+    story.append(
+        Image(
+            ruta_foto,
+            width=ancho * escala,
+            height=alto * escala
+        )
+    )
+
+    story.append(Spacer(1, 20))
+
+    observaciones = {
+        "Leve": "Se recomienda seguimiento periódico.",
+        "Urgente": "Se recomienda una evaluación especializada prioritaria.",
+        "Crítica": "Se recomienda una evaluación especializada inmediata."
+    }
+
+    story.append(
+        Paragraph("Observaciones", estilos["Heading2"])
+    )
+
+    story.append(
+        Paragraph(
+            observaciones[resultado["clasificacion"]],
+            estilos["Normal"]
+        )
+    )
+
+    story.append(Spacer(1, 10))
+
+    story.append(
+        Paragraph(
+            "Clasificación visual preliminar. "
+            "No sustituye una evaluación estructural profesional.",
+            estilos["Normal"]
+        )
+    )
+
+    story.append(Spacer(1, 20))
+
+    story.append(
+        Paragraph(
+            "Preserving the past, inspiring the future.",
+            estilos["Italic"]
+        )
+    )
+
+    return doc, story, str(ruta_pdf)
