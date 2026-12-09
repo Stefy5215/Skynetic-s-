@@ -38,7 +38,7 @@ Escuchar a quienes trabajan diariamente para proteger nuestra historia nos permi
   <tr>
     <td><img src="Tikal 5.jpg" width="250"></td>
     <td><img src="Tikal 4.jpg" width="250"></td>
-    <td><img src="Tikal 6.jpg.jfif" width="250"></td>
+    <td><img src="Tikal 6.jpg" width="250"></td>
   </tr>
 </table>
 ### Yaxhá – Petén | De la teoría a la realidad
