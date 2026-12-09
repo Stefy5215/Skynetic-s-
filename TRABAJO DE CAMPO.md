@@ -3,6 +3,7 @@
 Con Aerofix, decidimos ir más allá del prototipo y adentrarnos en el corazón del patrimonio arqueológico de Guatemala, donde cada grieta cuenta una historia y cada descubrimiento representa una oportunidad para preservar nuestro pasado.
 
 •[Objetivos](#Objetivos)
+•[Visitas](#Visitas)
 ## Objetivos 
 
 • Comprender la problemática del deterioro del patrimonio arqueológico directamente desde su origen.
@@ -16,3 +17,26 @@ Con Aerofix, decidimos ir más allá del prototipo y adentrarnos en el corazón 
 • Identificar oportunidades de mejora tecnológica a partir de las observaciones de campo.
 
 • Validar el potencial de Aerofix como herramienta de apoyo para la preservación del patrimonio cultural.
+
+## Visitas
+
+No queríamos desarrollar una solución únicamente detrás de una computadora. Decidimos acercarnos a quienes dedican su vida a proteger nuestro patrimonio, conocer sus dificultades y comprender cómo Aerofix podría contribuir a su labor.
+
+### Tikal – Petén | Comprendiendo la problemática
+
+Visitamos Tikal con el objetivo de conocer de primera mano los desafíos que enfrentan los arqueólogos en la conservación de los monumentos. A través de entrevistas y observaciones de las estructuras, comprendimos la dificultad de detectar grietas en zonas de difícil acceso y las consecuencias que estas pueden representar para nuestro patrimonio.
+
+Escuchar a quienes trabajan diariamente para proteger nuestra historia nos permitió comprender la verdadera importancia de nuestro proyecto.
+
+### Yaxhá – Petén | De la teoría a la realidad
+
+En Yaxhá realizamos pruebas de campo con Aerofix, evaluando su funcionamiento y su capacidad de detección de grietas en un entorno arqueológico real. Además, conversamos con especialistas para conocer sus perspectivas sobre la implementación de nuevas tecnologías en la conservación.
+
+Después de meses de desarrollo, ver nuestra tecnología en un escenario real nos recordó por qué comenzamos este proyecto.
+
+### Iximché – Chimaltenango | Ampliando nuestra investigación
+
+Visitamos Iximché con el propósito de ampliar nuestra investigación, observar diferentes estructuras arqueológicas y comprender cómo sus características y condiciones de conservación podrían influir en la implementación de Aerofix.
+
+Esta experiencia nos permitió reconocer que cada sitio presenta desafíos particulares, pero todos comparten una misma necesidad: preservar su historia para las futuras generaciones.
+
