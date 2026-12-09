@@ -1,95 +1,90 @@
-¿Qué sucede cuando la tecnología sale del laboratorio y se enfrenta a siglos de historia?
+**What happens when technology leaves the laboratory and faces centuries of history?**
 
-Con Aerofix, decidimos ir más allá del prototipo y adentrarnos en el corazón del patrimonio arqueológico de Guatemala, donde cada grieta cuenta una historia y cada descubrimiento representa una oportunidad para preservar nuestro pasado.
+With Aerofix, we decided to go beyond the prototype and venture into the heart of Guatemala's archaeological heritage, where every crack tells a story and every discovery represents an opportunity to preserve our past.
 
-•[Objetivos](#Objetivos)
+- [Objectives](#objectives)
+- [Field Visits](#field-visits)
+- [The Voice of Those Who Protect Our History](#the-voice-of-those-who-protect-our-history)
+- [Implemented Improvement](#implemented-improvement)
+- [Conclusions](#conclusions)
 
-•[Visitas](#Visitas)
+## Objectives
 
-•[La voz de quienes protegen nuestra historia](#La-voz-de-quienes-protegen-nuestra-historia)
+- Understand the deterioration of archaeological heritage directly at its source.
 
-•[Mejora implementada](#Mejora-implementada)
+- Learn about the experiences and needs of archaeologists and conservation specialists.
 
-•[Conclusiones](#Conclusiones)
+- Identify the main challenges in crack detection.
 
-## Objetivos 
+- Evaluate Aerofix's performance under real-world conditions.
 
+- Identify opportunities for technological improvement based on field observations.
 
-• Comprender la problemática del deterioro del patrimonio arqueológico directamente desde su origen.
+- Validate Aerofix's potential as a supporting tool for cultural heritage preservation.
 
-• Conocer las experiencias y necesidades de arqueólogos y especialistas en conservación.
+## Field Visits
 
-• Identificar las principales dificultades en la detección de grietas.
+We did not want to develop a solution solely behind a computer screen. We decided to meet those who dedicate their lives to protecting our heritage, understand their challenges, and discover how Aerofix could contribute to their work.
 
-• Evaluar el funcionamiento de Aerofix en condiciones reales.
+### Tikal – Petén | Understanding the Problem
 
-• Identificar oportunidades de mejora tecnológica a partir de las observaciones de campo.
+We visited Tikal to gain firsthand knowledge of the challenges archaeologists face in preserving monuments. Through interviews and structural observations, we understood the difficulty of detecting cracks in hard-to-reach areas and the consequences they may have for our heritage.
 
-• Validar el potencial de Aerofix como herramienta de apoyo para la preservación del patrimonio cultural.
+Listening to those who work every day to protect our history allowed us to understand the true importance of our project.
 
-## Visitas
-
-No queríamos desarrollar una solución únicamente detrás de una computadora. Decidimos acercarnos a quienes dedican su vida a proteger nuestro patrimonio, conocer sus dificultades y comprender cómo Aerofix podría contribuir a su labor.
-
-### Tikal – Petén | Comprendiendo la problemática
-
-Visitamos Tikal con el objetivo de conocer de primera mano los desafíos que enfrentan los arqueólogos en la conservación de los monumentos. A través de entrevistas y observaciones de las estructuras, comprendimos la dificultad de detectar grietas en zonas de difícil acceso y las consecuencias que estas pueden representar para nuestro patrimonio.
-
-Escuchar a quienes trabajan diariamente para proteger nuestra historia nos permitió comprender la verdadera importancia de nuestro proyecto.
-
-| Fotografía 1 | Fotografía 2 | Fotografía 3 |
+| Photograph 1 | Photograph 2 | Photograph 3 |
 | --- | --- | --- |
 | ![](imagenes/Tikal%201.jpg) | ![](imagenes/Tikal%202.jpg) | ![](imagenes/Tikal%203.jpg) |
 | ![](imagenes/Tikal%204.jpg) | ![](imagenes/Tikal%205.jpg) | ![](imagenes/Tikal%206.jpg) |
 
-### Yaxhá – Petén | De la teoría a la realidad
+### Yaxhá – Petén | From Theory to Reality
 
-En Yaxhá realizamos pruebas de campo con Aerofix, evaluando su funcionamiento y su capacidad de detección de grietas en un entorno arqueológico real. Además, conversamos con especialistas para conocer sus perspectivas sobre la implementación de nuevas tecnologías en la conservación.
+At Yaxhá, we conducted field tests with Aerofix, evaluating its performance and crack detection capabilities in a real archaeological environment. We also spoke with specialists to understand their perspectives on implementing new technologies in heritage conservation.
 
-Después de meses de desarrollo, ver nuestra tecnología en un escenario real nos recordó por qué comenzamos este proyecto.
+After months of development, seeing our technology operate in a real-world setting reminded us why we started this project.
 
-| Fotografía 1 | Fotografía 2 | Fotografía 3 |
+| Photograph 1 | Photograph 2 | Photograph 3 |
 | --- | --- | --- |
 | ![](imagenes/Yaxha%201.jpg) | ![](imagenes/Yaxha%202.jpg) | ![](imagenes/Yaxha%203.jpg) |
 | ![](imagenes/Yaxha%204.jpg) | ![](imagenes/Yaxha%205.jpg) | ![](imagenes/Yaxha%206.jpg) |
 
-### Iximché – Chimaltenango | Ampliando nuestra investigación
+### Iximché – Chimaltenango | Expanding Our Research
 
-Visitamos Iximché con el propósito de ampliar nuestra investigación, observar diferentes estructuras arqueológicas y comprender cómo sus características y condiciones de conservación podrían influir en la implementación de Aerofix.
+We visited Iximché to expand our research, observe different archaeological structures, and understand how their characteristics and conservation conditions could influence the implementation of Aerofix.
 
-Esta experiencia nos permitió reconocer que cada sitio presenta desafíos particulares, pero todos comparten una misma necesidad: preservar su historia para las futuras generaciones.
+This experience helped us recognize that each site presents unique challenges, yet they all share a common need: preserving their history for future generations.
 
-| Fotografía 1 | Fotografía 2 | Fotografía 3 |
+| Photograph 1 | Photograph 2 | Photograph 3 |
 | --- | --- | --- |
 | ![](imagenes/Iximche%201.jpg) | ![](imagenes/Iximche%202.jpg) | ![](imagenes/Iximche%203.jpg) |
 | ![](imagenes/Iximche%204.jpg) | ![](imagenes/Iximche%205.jpg) | ![](imagenes/Iximche%206.jpg) |
 
-## La voz de quienes protegen nuestra historia
+## The Voice of Those Who Protect Our History
 
-Durante nuestras visitas de campo, tuvimos la oportunidad de entrevistar a arqueólogos y especialistas que dedican su vida a la conservación del patrimonio cultural. Sus testimonios nos permitieron comprender las limitaciones de las inspecciones tradicionales y reconocer el potencial de Aerofix como herramienta para facilitar su labor.
+During our field visits, we had the opportunity to interview archaeologists and specialists who dedicate their lives to cultural heritage conservation. Their testimonies allowed us to understand the limitations of traditional inspections and recognize Aerofix's potential as a tool to support their work.
 
-Estas conversaciones nos confirmaron que nuestro proyecto no nace únicamente de una idea innovadora, sino de una necesidad real. Como tres jóvenes guatemaltecas, entendimos que nuestra capacidad de crear tecnología también implica una responsabilidad con nuestra historia.
+These conversations confirmed that our project was born not merely from an innovative idea, but from a real need. As three young Guatemalan women, we understood that our ability to create technology also comes with a responsibility to protect our history.
 
-Aerofix no nació para ganar una competencia, sino para proteger un legado que, una vez perdido, ninguna tecnología podría recuperar. Quizás hoy nuestro equipo no pueda estar físicamente frente a ustedes, pero nuestro trabajo, nuestro propósito y nuestra ilusión están más presentes que nunca.
+**Aerofix was not created to win a competition, but to protect a legacy that, once lost, no technology could ever recover. Although our team may not be physically standing before you today, our work, our purpose, and our dreams are more present than ever.**
 
-## Mejora implementada 
-*A partir del trabajo de campo*
+## Implemented Improvement
 
-Durante las entrevistas, los arqueólogos nos recomendaron incorporar la medición de la profundidad de las grietas. Atendiendo esta necesidad, mejoramos Aerofix para que, además de detectar grietas, pueda estimar su profundidad, proporcionando información más completa para evaluar el deterioro de las estructuras arqueológicas.
+*Based on our fieldwork*
 
-Esta mejora refleja nuestro compromiso de escuchar a los especialistas y transformar sus necesidades en soluciones tecnológicas.
+During the interviews, archaeologists recommended incorporating crack depth measurement. In response to this need, we improved Aerofix so that, in addition to detecting cracks, it can estimate their depth, providing more comprehensive information for assessing the deterioration of archaeological structures.
 
-Aerofix no solo evolucionó gracias a nuestros conocimientos, sino también gracias a las voces de quienes dedican su vida a proteger nuestra historia.
+This improvement reflects our commitment to listening to specialists and transforming their needs into technological solutions.
 
-## Conclusiones
+Aerofix evolved not only through our technical knowledge, but also through the voices of those who dedicate their lives to protecting our history.
 
-El trabajo de campo nos permitió confirmar que Aerofix responde a una necesidad real en la conservación del patrimonio arqueológico. Las visitas a Tikal, Yaxhá e Iximché, junto con las entrevistas a arqueólogos, fueron fundamentales para comprender la problemática, evaluar nuestra tecnología e implementar mejoras basadas en las necesidades de los especialistas.
+## Conclusions
 
-Como equipo, demostramos que la robótica y la inteligencia artificial pueden convertirse en aliadas de la arqueología, facilitando la detección y evaluación de grietas y contribuyendo a la preservación de estructuras históricas.
+Our fieldwork allowed us to confirm that Aerofix addresses a real need in archaeological heritage conservation. Our visits to Tikal, Yaxhá, and Iximché, together with interviews with archaeologists, were essential to understanding the problem, evaluating our technology, and implementing improvements based on the needs of specialists.
 
-Este proyecto nos enseñó que la innovación no depende de la edad, sino de la capacidad de observar, escuchar y transformar una problemática en una solución.
+As a team, we demonstrated that robotics and artificial intelligence can become powerful allies of archaeology, facilitating crack detection and assessment while contributing to the preservation of historical structures.
 
-Como tres jóvenes guatemaltecas, soñamos con un futuro en el que la tecnología no solo nos permita descubrir nuevos mundos, sino también proteger aquel que nuestros antepasados nos dejaron.
+This project taught us that innovation is not defined by age, but by the ability to observe, listen, and transform a problem into a solution.
 
-Aerofix — Preserving the past, inspiring the future.
+**As three young Guatemalan women, we dream of a future where technology not only allows us to discover new worlds, but also helps us protect the one our ancestors left behind.**
 
+**Aerofix — Preserving the past, inspiring the future.**
