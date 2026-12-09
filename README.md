@@ -24,6 +24,13 @@ We are Skynetic's, a team of three 16-year-old Guatemalan girls passionate about
 - [Computer Vision](Computer_Vision/)
 - [Communication](Communication/)
 
+## Project 🎥
+
+Discover Aerofix in action and explore how our technology contributes to the preservation of archaeological heritage.
+
+[![Watch Aerofix in Action](https://img.youtube.com/vi/O5u81x28sIo/0.jpg)](https://youtu.be/O5u81x28sIo)
+
+▶️ [Watch the full video on YouTube](https://youtu.be/O5u81x28sIo)
 
 ## Table of Contents
 
