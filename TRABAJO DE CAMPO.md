@@ -8,6 +8,8 @@ Con Aerofix, decidimos ir más allá del prototipo y adentrarnos en el corazón 
 
 •[La voz de quienes protegen nuestra historia](#La-voz-de-quienes-protegen-nuestra-historia)
 
+•[Mejora implementada](#Mejora-implementada)
+
 
 ## Objetivos 
 
@@ -68,4 +70,13 @@ Durante nuestras visitas de campo, tuvimos la oportunidad de entrevistar a arque
 Estas conversaciones nos confirmaron que nuestro proyecto no nace únicamente de una idea innovadora, sino de una necesidad real. Como tres jóvenes guatemaltecas, entendimos que nuestra capacidad de crear tecnología también implica una responsabilidad con nuestra historia.
 
 Aerofix no nació para ganar una competencia, sino para proteger un legado que, una vez perdido, ninguna tecnología podría recuperar. Quizás hoy nuestro equipo no pueda estar físicamente frente a ustedes, pero nuestro trabajo, nuestro propósito y nuestra ilusión están más presentes que nunca.
+
+## Mejora implementada 
+*A partir del trabajo de campo*
+
+Durante las entrevistas, los arqueólogos nos recomendaron incorporar la medición de la profundidad de las grietas. Atendiendo esta necesidad, mejoramos Aerofix para que, además de detectar grietas, pueda estimar su profundidad, proporcionando información más completa para evaluar el deterioro de las estructuras arqueológicas.
+
+Esta mejora refleja nuestro compromiso de escuchar a los especialistas y transformar sus necesidades en soluciones tecnológicas.
+
+Aerofix no solo evolucionó gracias a nuestros conocimientos, sino también gracias a las voces de quienes dedican su vida a proteger nuestra historia.
 
