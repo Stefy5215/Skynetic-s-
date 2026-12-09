@@ -31,14 +31,14 @@ Escuchar a quienes trabajan diariamente para proteger nuestra historia nos permi
 
 <table>
   <tr>
-    <td><img src="Tikal 1" width="250"></td>
-    <td><img src="foto2.jpg" width="250"></td>
-    <td><img src="foto3.jpg" width="250"></td>
+    <td><img src="Tikal 1.jfif" width="250"></td>
+    <td><img src="Tikal 2.jfif" width="250"></td>
+    <td><img src="Tikal 3.jfif" width="250"></td>
   </tr>
   <tr>
-    <td><img src="foto4.jpg" width="250"></td>
-    <td><img src="foto5.jpg" width="250"></td>
-    <td><img src="foto6.jpg" width="250"></td>
+    <td><img src="Tikal 5.jfif" width="250"></td>
+    <td><img src="Tikal 4.jfif" width="250"></td>
+    <td><img src="Tikal 6.jfif" width="250"></td>
   </tr>
 </table>
 ### Yaxhá – Petén | De la teoría a la realidad
